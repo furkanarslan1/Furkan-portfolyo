@@ -6,6 +6,7 @@ import '../globals.css'
 import { getDictionary, hasLocale } from './dictionaries'
 import Header from '@/components/layout/Header'
 import Footer from '@/components/layout/Footer'
+import GithubFab from '@/components/layout/GithubFab'
 
 const BASE_URL = 'https://www.furkanarslandev.com'
 
@@ -102,6 +103,7 @@ export default async function RootLayout({
         <Header dict={dict} locale={lang} />
         {children}
         <Footer />
+        <GithubFab />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-FBFQMDV536" strategy="afterInteractive" />
         <Script id="ga-init" strategy="afterInteractive">{`
           window.dataLayer = window.dataLayer || [];

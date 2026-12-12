@@ -118,8 +118,7 @@ export default function Header({
           </div>
         </nav>
 
-        <div className="flex md:hidden items-center gap-1 text-white">
-          <GithubIcon />
+        <div className="flex md:hidden text-white">
           <MobileMenu navItems={navItems} locale={locale} />
         </div>
       </div>
