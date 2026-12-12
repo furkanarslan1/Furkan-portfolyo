@@ -1,6 +1,9 @@
 import Image from "next/image";
 import { type Locale } from "@/app/[lang]/dictionaries";
 import HeroTypewriter from "./HeroTypewriter";
+import { SiGithub } from "react-icons/si";
+
+const GITHUB_URL = "https://github.com/furkanarslan1";
 
 type HeroDict = {
   greeting: string;
@@ -65,6 +68,15 @@ export default function Hero({
               style={{ background: "transparent" }}
             >
               {dict.cta_projects}
+            </a>
+            <a
+              href={GITHUB_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-medium text-white/80 hover:text-white border border-white/15 hover:border-brand/60 bg-white/5 transition-colors"
+            >
+              <SiGithub size={16} />
+              github.com/furkanarslan1
             </a>
           </div>
         </div>

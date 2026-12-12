@@ -4,6 +4,24 @@ import { useEffect, useState } from "react";
 import { type Locale } from "@/app/[lang]/dictionaries";
 import LocaleSwitcher from "./LocaleSwitcher";
 import MobileMenu from "./MobileMenu";
+import { SiGithub } from "react-icons/si";
+
+const GITHUB_URL = "https://github.com/furkanarslan1";
+
+function GithubIcon() {
+  return (
+    <a
+      href={GITHUB_URL}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="GitHub"
+      title="GitHub"
+      className="flex items-center justify-center w-9 h-9 rounded-full text-white/70 hover:text-white hover:bg-white/10 transition-colors"
+    >
+      <SiGithub size={18} />
+    </a>
+  );
+}
 
 type Dict = {
   nav: {
@@ -95,9 +113,13 @@ export default function Header({
           <div className={scrolled ? "ml-2" : "ml-6"}>
             <LocaleSwitcher locale={locale} />
           </div>
+          <div className="ml-1">
+            <GithubIcon />
+          </div>
         </nav>
 
-        <div className="flex md:hidden text-white">
+        <div className="flex md:hidden items-center gap-1 text-white">
+          <GithubIcon />
           <MobileMenu navItems={navItems} locale={locale} />
         </div>
       </div>
