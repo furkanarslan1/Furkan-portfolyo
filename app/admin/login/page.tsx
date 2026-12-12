@@ -6,7 +6,7 @@ export default function LoginPage() {
       <div className="w-full max-w-sm px-6">
         <div className="mb-8 text-center">
           <h1 className="text-2xl font-bold">Admin Girişi</h1>
-          <p className="text-muted-foreground text-sm mt-1">furkanarslan.dev</p>
+          <p className="text-muted-foreground text-sm mt-1">furkanarslandev.com</p>
         </div>
         <LoginForm />
       </div>

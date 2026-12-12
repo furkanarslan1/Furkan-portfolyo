@@ -54,7 +54,7 @@ export default function AdminSidebar() {
         <Link href="/admin" className="text-base font-semibold">
           Admin Panel
         </Link>
-        <p className="text-xs text-muted-foreground mt-0.5">furkanarslan.dev</p>
+        <p className="text-xs text-muted-foreground mt-0.5">furkanarslandev.com</p>
       </SidebarHeader>
 
       <SidebarContent>

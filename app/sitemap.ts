@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { getPublishedProjects } from '@/lib/db/queries'
 
-const BASE_URL = 'https://furkanarslan.dev'
+const BASE_URL = 'https://www.furkanarslandev.com'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const projects = await getPublishedProjects()

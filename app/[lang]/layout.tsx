@@ -7,7 +7,7 @@ import { getDictionary, hasLocale } from './dictionaries'
 import Header from '@/components/layout/Header'
 import Footer from '@/components/layout/Footer'
 
-const BASE_URL = 'https://furkanarslan.dev'
+const BASE_URL = 'https://www.furkanarslandev.com'
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
