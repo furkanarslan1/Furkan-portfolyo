@@ -133,7 +133,7 @@ export default function Projects({
   locale: Locale
   projects: Project[]
 }) {
-  const visible = projects.slice(0, 3)
+  const visible = projects.slice(0, 6)
   const [selected, setSelected] = useState<Project | null>(null)
 
   return (
