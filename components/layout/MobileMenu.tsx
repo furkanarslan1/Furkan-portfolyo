@@ -31,7 +31,7 @@ export default function MobileMenu({
       <SheetContent
         side="right"
         className="flex flex-col border-l border-white/8 pt-20 pb-10 px-6 overflow-hidden"
-        style={{ background: "#0a0a0f" }}
+        style={{ background: "#141311" }}
       >
         {/* Animated blobs — same as site background */}
         <div className="absolute inset-0 pointer-events-none overflow-hidden -z-10">
@@ -39,7 +39,7 @@ export default function MobileMenu({
             className="absolute -top-20 -left-10 w-72 h-72 rounded-full blur-2xl"
             style={{
               background:
-                "radial-gradient(circle, rgba(109,40,217,0.55), transparent 70%)",
+                "radial-gradient(circle, rgba(217,100,58,0.45), transparent 70%)",
               animation: "blob1 9s ease-in-out infinite",
             }}
           />
@@ -47,7 +47,7 @@ export default function MobileMenu({
             className="absolute bottom-10 right-0 w-60 h-60 rounded-full blur-2xl"
             style={{
               background:
-                "radial-gradient(circle, rgba(67,56,202,0.5), transparent 70%)",
+                "radial-gradient(circle, rgba(177,77,41,0.4), transparent 70%)",
               animation: "blob2 12s ease-in-out infinite",
             }}
           />
@@ -55,7 +55,7 @@ export default function MobileMenu({
             className="absolute top-1/2 left-1/4 w-48 h-48 rounded-full blur-2xl"
             style={{
               background:
-                "radial-gradient(circle, rgba(139,92,246,0.4), transparent 70%)",
+                "radial-gradient(circle, rgba(242,207,98,0.22), transparent 70%)",
               animation: "blob3 7s ease-in-out infinite",
             }}
           />
@@ -77,7 +77,7 @@ export default function MobileMenu({
               onClick={() => setOpen(false)}
               className="text-sm font-medium text-white/70 hover:text-white transition-all duration-200 px-4 py-2"
               style={{
-                background: "rgba(10,10,15,0.6)",
+                background: "rgba(20,19,17,0.6)",
                 backdropFilter: "blur(12px)",
                 border: "1px solid rgba(255,255,255,0.08)",
                 borderRadius: "1rem",

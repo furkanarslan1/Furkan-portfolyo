@@ -2,7 +2,6 @@
 
 import { db } from '@/lib/db'
 import { sectionContent } from '@/lib/db/schema'
-import { eq } from 'drizzle-orm'
 import { revalidatePath } from 'next/cache'
 import { requireAuth } from '@/lib/session'
 

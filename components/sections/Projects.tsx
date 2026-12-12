@@ -47,9 +47,9 @@ function ProjectModal({
       <div
         className="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-2xl flex flex-col"
         style={{
-          background: 'rgba(12,12,20,0.95)',
+          background: 'rgba(31,30,27,0.95)',
           border: '1px solid rgba(255,255,255,0.1)',
-          boxShadow: '0 0 60px 0 rgba(99,102,241,0.2), 0 0 0 1px rgba(255,255,255,0.05)',
+          boxShadow: '0 0 60px 0 rgba(238,132,82,0.2), 0 0 0 1px rgba(255,255,255,0.05)',
           backdropFilter: 'blur(20px)',
         }}
         onClick={(e) => e.stopPropagation()}
@@ -69,7 +69,7 @@ function ProjectModal({
             {project.title[locale]}
           </h2>
 
-          <p className="text-white/60 text-sm leading-relaxed">
+          <p className="text-white/60 text-sm leading-relaxed whitespace-pre-line">
             {project.description[locale]}
           </p>
 
@@ -80,8 +80,8 @@ function ProjectModal({
                 key={tag}
                 className="text-xs px-3 py-1 rounded-full text-white/60"
                 style={{
-                  background: 'rgba(99,102,241,0.1)',
-                  border: '1px solid rgba(99,102,241,0.2)',
+                  background: 'rgba(238,132,82,0.1)',
+                  border: '1px solid rgba(238,132,82,0.2)',
                 }}
               >
                 {tag}

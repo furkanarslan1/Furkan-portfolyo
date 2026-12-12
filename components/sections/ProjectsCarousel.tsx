@@ -94,7 +94,7 @@ export default function ProjectsCarousel({ experiences, locale }: Props) {
 
                   <button
                     onClick={() => openModal(exp)}
-                    className="self-start text-sm text-white px-4 py-1 rounded-2xl cursor-pointer shadow-sm hover:shadow-indigo-500/50 hover:shadow-md transition-all duration-300 bg-linear-to-r from-indigo-500 to-violet-500"
+                    className="self-start text-sm text-white px-4 py-1 rounded-2xl cursor-pointer shadow-sm hover:shadow-brand/50 hover:shadow-md transition-all duration-300 bg-linear-to-r from-brand-deep to-brand"
                   >
                     {t.readMore}
                   </button>
@@ -112,10 +112,10 @@ export default function ProjectsCarousel({ experiences, locale }: Props) {
           onClick={closeModal}
         >
           <div
-            className="relative w-full max-w-lg rounded-2xl border border-white/10 p-7 shadow-2xl"
+            className="relative w-full max-w-lg max-h-[85vh] overflow-y-auto rounded-2xl border border-white/10 p-7 shadow-2xl"
             style={{
               backdropFilter: "blur(24px)",
-              background: "rgba(15,15,30,0.85)",
+              background: "rgba(31,30,27,0.9)",
             }}
             onClick={(e) => e.stopPropagation()}
           >
@@ -130,20 +130,20 @@ export default function ProjectsCarousel({ experiences, locale }: Props) {
               {modal.title[locale]}
             </h3>
 
-            <p className="text-white/65 text-sm leading-relaxed">
+            <p className="text-white/65 text-sm leading-relaxed whitespace-pre-line">
               {modal.description[locale]}
             </p>
 
             {(modal.liveUrl || modal.githubUrl) && (
-              <div className="flex gap-3 mt-2">
+              <div className="flex gap-3 mt-5">
                 {modal.liveUrl && (
                   <a
                     href={modal.liveUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-1.5 text-xs text-indigo-400 hover:text-indigo-300 transition-colors"
+                    className="flex items-center gap-1.5 text-xs text-brand hover:text-brand-amber transition-colors"
                   >
-                    <ExternalLink size={13} /> Canlıya Git
+                    <ExternalLink size={13} /> {locale === "tr" ? "Canlıya Git" : "Live demo"}
                   </a>
                 )}
                 {modal.githubUrl && (

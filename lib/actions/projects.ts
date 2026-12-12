@@ -60,6 +60,7 @@ export async function createProject(formData: FormData) {
   revalidatePath('/admin/projects')
   revalidatePath('/tr')
   revalidatePath('/en')
+  revalidatePath('/[lang]/projects/[slug]', 'page')
 }
 
 export async function updateProject(id: number, formData: FormData) {
@@ -87,6 +88,7 @@ export async function updateProject(id: number, formData: FormData) {
   revalidatePath('/admin/projects')
   revalidatePath('/tr')
   revalidatePath('/en')
+  revalidatePath('/[lang]/projects/[slug]', 'page')
 }
 
 export async function deleteProject(id: number) {
@@ -95,6 +97,7 @@ export async function deleteProject(id: number) {
   revalidatePath('/admin/projects')
   revalidatePath('/tr')
   revalidatePath('/en')
+  revalidatePath('/[lang]/projects/[slug]', 'page')
 }
 
 export async function reorderProject(id: number, direction: 'up' | 'down') {
@@ -113,6 +116,7 @@ export async function reorderProject(id: number, direction: 'up' | 'down') {
   revalidatePath('/admin/projects')
   revalidatePath('/tr')
   revalidatePath('/en')
+  revalidatePath('/[lang]/projects/[slug]', 'page')
 }
 
 export async function togglePublished(id: number, published: boolean) {
@@ -121,4 +125,5 @@ export async function togglePublished(id: number, published: boolean) {
   revalidatePath('/admin/projects')
   revalidatePath('/tr')
   revalidatePath('/en')
+  revalidatePath('/[lang]/projects/[slug]', 'page')
 }

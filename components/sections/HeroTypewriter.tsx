@@ -30,8 +30,11 @@ export default function HeroTypewriter({ locale }: { locale: Locale }) {
         const t = setTimeout(() => setDisplay(display.slice(0, -1)), 35)
         return () => clearTimeout(t)
       } else {
-        setWordIdx((i) => (i + 1) % list.length)
-        setTyping(true)
+        const t = setTimeout(() => {
+          setWordIdx((i) => (i + 1) % list.length)
+          setTyping(true)
+        }, 300)
+        return () => clearTimeout(t)
       }
     }
   }, [display, typing, wordIdx, list])

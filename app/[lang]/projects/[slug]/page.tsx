@@ -1,3 +1,5 @@
+export const revalidate = 3600
+
 import { notFound } from 'next/navigation'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -23,7 +25,7 @@ export default async function ProjectPage({ params }: PageProps<'/[lang]/project
     getProjectBySlug(slug),
   ])
 
-  if (!project) notFound()
+  if (!project || !project.published) notFound()
 
   const title = project.title as { tr: string; en: string }
   const description = project.description as { tr: string; en: string }
@@ -76,7 +78,7 @@ export default async function ProjectPage({ params }: PageProps<'/[lang]/project
         </div>
 
         {/* Description */}
-        <p className="text-white/60 text-base leading-relaxed mb-10">
+        <p className="text-white/60 text-base leading-relaxed whitespace-pre-line mb-10">
           {description[lang]}
         </p>
 

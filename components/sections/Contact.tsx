@@ -11,8 +11,8 @@ const contacts = [
     value: 'furkanarslandev@gmail.com',
     href: 'mailto:furkanarslandev@gmail.com',
     Icon: Mail,
-    color: '#a78bfa',
-    glow: 'rgba(167,139,250,0.15)',
+    color: '#ee8452',
+    glow: 'rgba(238,132,82,0.15)',
   },
   {
     label: 'LinkedIn',
@@ -55,7 +55,7 @@ export default function Contact({ locale }: { locale: Locale }) {
 
           {/* Left: text */}
           <div className="flex-1 flex flex-col gap-6">
-            <p className="text-sm font-mono text-indigo-400 tracking-widest uppercase">
+            <p className="text-sm font-mono text-brand tracking-widest uppercase">
               {t.eyebrow}
             </p>
             <h2 className="text-4xl sm:text-5xl font-bold text-white leading-tight">
@@ -63,7 +63,7 @@ export default function Contact({ locale }: { locale: Locale }) {
               <br />
               <span
                 className="bg-clip-text text-transparent"
-                style={{ backgroundImage: 'linear-gradient(90deg, #a78bfa, #818cf8)' }}
+                style={{ backgroundImage: 'linear-gradient(90deg, #ee8452, #f2cf62)' }}
               >
                 {t.heading[1]}
               </span>

@@ -54,10 +54,10 @@ export default function Header({
             style={{
               width: `${progress}%`,
               background:
-                "linear-gradient(90deg, #6d28d9, #a78bfa, #818cf8, #38bdf8, #a78bfa, #6d28d9)",
+                "linear-gradient(90deg, #b14d29, #ee8452, #f2cf62, #d9643a, #ee8452, #b14d29)",
               backgroundSize: "200% auto",
               animation: "progress-flow 2.5s linear infinite",
-              boxShadow: "0 0 8px 1px rgba(167,139,250,0.6)",
+              boxShadow: "0 0 8px 1px rgba(238,132,82,0.6)",
             }}
           />
         </div>
@@ -74,7 +74,7 @@ export default function Header({
           style={
             scrolled
               ? {
-                  background: "rgba(10,10,15,0.6)",
+                  background: "rgba(20,19,17,0.6)",
                   backdropFilter: "blur(12px)",
                   border: "1px solid rgba(255,255,255,0.08)",
                   borderRadius: "1rem",

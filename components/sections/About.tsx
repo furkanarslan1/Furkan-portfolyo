@@ -143,7 +143,7 @@ export default function About({
         {/* Text */}
         <div className="flex flex-col gap-6 text-center lg:text-left">
           <div>
-            <p className="text-sm font-mono text-indigo-400 mb-2 tracking-widest uppercase">
+            <p className="text-sm font-mono text-brand mb-2 tracking-widest uppercase">
               {locale === 'tr' ? 'Ben kimim?' : 'Who am I?'}
             </p>
             <h2 className="text-3xl sm:text-4xl font-bold text-white">
